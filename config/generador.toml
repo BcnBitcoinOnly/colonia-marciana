@@ -1,0 +1,35 @@
+# Parámetros del generador (plan técnico 3.1). Las proporciones son ajustables tras el piloto (D2).
+
+[demanda]
+# Fracción de objetivos que contienen el bien. 2/3 + 1/2 + 4 x 1/3 = 2,5 = media de bienes por objetivo.
+fraccion_alta = "2/3"
+fraccion_perecedero = "1/2"
+fraccion_resto = "1/3"
+
+[objetivos]
+unidades = 6
+# Repartos de las 6 unidades; se permutan entre los bienes del objetivo.
+repartos_2 = [[3, 3], [2, 4]]
+repartos_3 = [[2, 2, 2], [1, 2, 3]]
+
+[oferta]
+holgura = "3/10"
+# En el perecedero, medida al cierre tras los m derretidos (D13).
+holgura_perecedero = "3/10"
+
+[dotacion]
+bienes_min = 3
+bienes_max = 4
+# Diferencia máxima de unidades entre la dotación mayor y la menor.
+desviacion_max = 2
+# Bien de alta demanda en muchas manos (D14.1): fracción mínima de poseedores y tope por tenencia.
+poseedores_alta = "1/2"
+tope_alta = 4
+
+[busqueda]
+reinicios = 4
+pasos = 12000
+temperatura_inicial = 2.0
+peso_debil = 1.0
+peso_ponderada = 0.2
+penalizacion = 100.0

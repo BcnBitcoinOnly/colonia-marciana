@@ -1,0 +1,9 @@
+[project]
+name = "menger"
+version = "0.1.0"
+description = "Juego de trueque por Telegram para la charla de praxeología en BBO"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["lento: pruebas de muchas semillas (se excluyen con -m 'not lento')"]

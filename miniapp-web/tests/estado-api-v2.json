@@ -1,0 +1,400 @@
+{
+  "en_juego": {
+    "version": 2,
+    "ahora": "2026-11-04T10:00:00Z",
+    "partida": {
+      "escenario": "marte",
+      "estado": "en_juego",
+      "dia": 3,
+      "dias_totales": 5,
+      "medianoches_pasadas": 2,
+      "medianoches_totales": 4,
+      "proxima_medianoche": "2026-11-04T23:00:00Z",
+      "arranque": "2026-11-02T09:00:00Z",
+      "cierre": "2026-11-06T21:00:00Z",
+      "tasa_perecedero_pct": 10,
+      "premio_sats": 30000,
+      "ofertas_abiertas_max": 3
+    },
+    "escenario_textos": {
+      "lugar": "la colonia",
+      "jugador": "colono",
+      "jugadores": "colonos",
+      "bienes_colectivo": "suministros",
+      "deterioro": "se sublima"
+    },
+    "bienes": [
+      {
+        "inicial": "H",
+        "nombre": "Hielo",
+        "perecedero": true
+      },
+      {
+        "inicial": "M",
+        "nombre": "Musgo",
+        "perecedero": false
+      },
+      {
+        "inicial": "F",
+        "nombre": "Fibra",
+        "perecedero": false
+      },
+      {
+        "inicial": "R",
+        "nombre": "Regolito",
+        "perecedero": false
+      },
+      {
+        "inicial": "E",
+        "nombre": "Esporas",
+        "perecedero": false
+      },
+      {
+        "inicial": "P",
+        "nombre": "Poliuretano",
+        "perecedero": false
+      }
+    ],
+    "yo": {
+      "usuario": "jug1"
+    },
+    "inventario": [
+      {
+        "bien": "H",
+        "cantidad_c": 405,
+        "tras_medianoche_c": 364
+      },
+      {
+        "bien": "M",
+        "cantidad_c": 100
+      },
+      {
+        "bien": "F",
+        "cantidad_c": 100
+      },
+      {
+        "bien": "E",
+        "cantidad_c": 200
+      }
+    ],
+    "encargo": {
+      "dia": 3,
+      "entrega": "medianoche",
+      "bienes": [
+        {
+          "bien": "E",
+          "cantidad_c": 100
+        },
+        {
+          "bien": "P",
+          "cantidad_c": 100
+        }
+      ]
+    },
+    "ofertas": [
+      {
+        "id": 2,
+        "autor": "jug1",
+        "da": {
+          "bien": "F",
+          "cantidad_c": 100
+        },
+        "pide": {
+          "bien": "M",
+          "cantidad_c": 100
+        },
+        "destinatario": "jug3",
+        "mia": true,
+        "para_mi": false,
+        "creada": "2026-11-04T10:00:00Z"
+      }
+    ],
+    "mis_ofertas_cerradas": [
+      {
+        "id": 3,
+        "estado": "cancelada",
+        "motivo": null,
+        "cerrada": "2026-11-04T10:00:00Z"
+      }
+    ],
+    "mis_dias": {
+      "dias": [
+        {
+          "dia": 1,
+          "cumplido": true
+        },
+        {
+          "dia": 2,
+          "cumplido": true
+        }
+      ],
+      "cumplidos": 2,
+      "racha": 2
+    },
+    "clasificacion": {
+      "tras_dia": 2,
+      "grupos": [
+        {
+          "dias": 2,
+          "jugadores": [
+            {
+              "usuario": "jug1",
+              "racha": 2
+            }
+          ]
+        },
+        {
+          "dias": 1,
+          "jugadores": [
+            {
+              "usuario": "jug2",
+              "racha": null
+            }
+          ]
+        }
+      ]
+    },
+    "eventos": [
+      {
+        "noche": 1,
+        "tipo": "cosecha",
+        "bien": "F"
+      }
+    ],
+    "sorteo": {
+      "bloque": 870720
+    },
+    "registro": [
+      {
+        "numero": 1,
+        "ts": "2026-11-04T10:00:00Z",
+        "tipo": "INTERCAMBIO",
+        "oferta_id": 1,
+        "de": "jug2",
+        "a": "jug1",
+        "da": {
+          "bien": "M",
+          "cantidad_c": 100
+        },
+        "recibe": {
+          "bien": "E",
+          "cantidad_c": 100
+        }
+      },
+      {
+        "numero": 2,
+        "ts": "2026-11-04T10:00:00Z",
+        "tipo": "TRANSFERENCIA",
+        "oferta_id": null,
+        "de": "jug1",
+        "a": "jug2",
+        "da": {
+          "bien": "F",
+          "cantidad_c": 100
+        },
+        "recibe": null
+      }
+    ],
+    "hashes": {
+      "genesis": "8ca26f4aabae50a8de74c2256fc8c0635a991335654fcd33ae6a6328251e2291",
+      "dias": [
+        {
+          "dia": 1,
+          "hash": "e9f5b33d69c4ac86b7c0a551e25c82ac0598cb1f58aaa89405d6753dd18cfd01"
+        },
+        {
+          "dia": 2,
+          "hash": "7c3054631c0aa18dd1f172f55314ec07313cd15dbc991208cb81bace2c240d54"
+        }
+      ]
+    }
+  },
+  "cerrada": {
+    "version": 2,
+    "ahora": "2026-11-06T22:00:00Z",
+    "partida": {
+      "escenario": "marte",
+      "estado": "cerrada",
+      "dia": 5,
+      "dias_totales": 5,
+      "medianoches_pasadas": 4,
+      "medianoches_totales": 4,
+      "proxima_medianoche": null,
+      "arranque": "2026-11-02T09:00:00Z",
+      "cierre": "2026-11-06T21:00:00Z",
+      "tasa_perecedero_pct": 10,
+      "premio_sats": 30000,
+      "ofertas_abiertas_max": 3
+    },
+    "escenario_textos": {
+      "lugar": "la colonia",
+      "jugador": "colono",
+      "jugadores": "colonos",
+      "bienes_colectivo": "suministros",
+      "deterioro": "se sublima"
+    },
+    "bienes": [
+      {
+        "inicial": "H",
+        "nombre": "Hielo",
+        "perecedero": true
+      },
+      {
+        "inicial": "M",
+        "nombre": "Musgo",
+        "perecedero": false
+      },
+      {
+        "inicial": "F",
+        "nombre": "Fibra",
+        "perecedero": false
+      },
+      {
+        "inicial": "R",
+        "nombre": "Regolito",
+        "perecedero": false
+      },
+      {
+        "inicial": "E",
+        "nombre": "Esporas",
+        "perecedero": false
+      },
+      {
+        "inicial": "P",
+        "nombre": "Poliuretano",
+        "perecedero": false
+      }
+    ],
+    "yo": {
+      "usuario": "jug1"
+    },
+    "inventario": [
+      {
+        "bien": "H",
+        "cantidad_c": 418
+      }
+    ],
+    "encargo": null,
+    "ofertas": [],
+    "mis_ofertas_cerradas": [],
+    "mis_dias": {
+      "dias": [
+        {
+          "dia": 1,
+          "cumplido": true
+        },
+        {
+          "dia": 2,
+          "cumplido": true
+        },
+        {
+          "dia": 3,
+          "cumplido": true
+        },
+        {
+          "dia": 4,
+          "cumplido": true
+        },
+        {
+          "dia": 5,
+          "cumplido": true
+        }
+      ],
+      "cumplidos": 5,
+      "racha": 5
+    },
+    "clasificacion": {
+      "tras_dia": 5,
+      "grupos": [
+        {
+          "dias": 5,
+          "jugadores": [
+            {
+              "usuario": "jug1",
+              "racha": 5
+            }
+          ]
+        },
+        {
+          "dias": 1,
+          "jugadores": [
+            {
+              "usuario": "jug2",
+              "racha": null
+            }
+          ]
+        }
+      ]
+    },
+    "eventos": [
+      {
+        "noche": 1,
+        "tipo": "cosecha",
+        "bien": "F"
+      }
+    ],
+    "sorteo": {
+      "bloque": 870720
+    },
+    "registro": [
+      {
+        "numero": 1,
+        "ts": "2026-11-04T10:00:00Z",
+        "tipo": "INTERCAMBIO",
+        "oferta_id": 1,
+        "de": "jug2",
+        "a": "jug1",
+        "da": {
+          "bien": "M",
+          "cantidad_c": 100
+        },
+        "recibe": {
+          "bien": "E",
+          "cantidad_c": 100
+        }
+      },
+      {
+        "numero": 2,
+        "ts": "2026-11-04T10:00:00Z",
+        "tipo": "TRANSFERENCIA",
+        "oferta_id": null,
+        "de": "jug1",
+        "a": "jug2",
+        "da": {
+          "bien": "F",
+          "cantidad_c": 100
+        },
+        "recibe": null
+      }
+    ],
+    "hashes": {
+      "genesis": "8ca26f4aabae50a8de74c2256fc8c0635a991335654fcd33ae6a6328251e2291",
+      "dias": [
+        {
+          "dia": 1,
+          "hash": "e9f5b33d69c4ac86b7c0a551e25c82ac0598cb1f58aaa89405d6753dd18cfd01"
+        },
+        {
+          "dia": 2,
+          "hash": "7c3054631c0aa18dd1f172f55314ec07313cd15dbc991208cb81bace2c240d54"
+        },
+        {
+          "dia": 3,
+          "hash": "cc4106717b042a514e2f99d5b82d266c5cb6a727840506346df8e20e3892ce0f"
+        },
+        {
+          "dia": 4,
+          "hash": "1a27c2326b2db836d939b9c0bd3149d3dd8644cb4b39c4473fb8deba8c19d20e"
+        },
+        {
+          "dia": 5,
+          "hash": "c22bae029fd7aa11272fff9df65fdcc3b0a8a84e0ae4c377c96f8964b068aedd"
+        }
+      ]
+    },
+    "cierre": {
+      "dias_cumplidos": 5,
+      "papeletas": 5
+    }
+  }
+}

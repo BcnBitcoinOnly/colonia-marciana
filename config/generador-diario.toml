@@ -1,0 +1,44 @@
+# Parámetros del generador diario (juego real v2: D28, D29, D31, D36 y D37; plan técnico §15.3).
+# Un encargo de 12 unidades por jugador y día, 5 días. La cantidad inicial de cada bien es un 30 %
+# más que la demanda del día que más lo pide; cada noche se repone hasta ella (D29).
+
+[demanda]
+# Fracción de encargos de cada día que contienen el bien (D2). 2/3 + 1/2 + 4 x 1/3 = 2,5.
+fraccion_alta = "2/3"
+fraccion_perecedero = "1/2"
+fraccion_resto = "1/3"
+
+[objetivos]
+unidades = 12
+# Repartos de las 12 unidades; se permutan entre los bienes del encargo (como generador-12.toml).
+repartos_2 = [[6, 6], [4, 8]]
+repartos_3 = [[4, 4, 4], [2, 4, 6]]
+
+[oferta]
+# Cantidad inicial = ceil((1 + holgura) x máx. demanda diaria). El perecedero no lleva holgura
+# aparte: el deterioro va antes que la reposición, así que cada día empieza con la cantidad inicial.
+holgura = "3/10"
+holgura_perecedero = "3/10"
+
+[dotacion]
+bienes_min = 3
+bienes_max = 4
+desviacion_max = 4
+poseedores_alta = "1/2"
+tope_alta = 16
+# Como mucho esta fracción de cada bien del encargo del DÍA 1 al empezar (D23).
+tenencia_encargo_max = "1/4"
+
+[diario]
+dias = 5
+eventos = 2
+margen_espera = 1
+
+[busqueda]
+# Recocido del día 1 (plan técnico 3.2, paso 7), sin cambios.
+reinicios = 8
+pasos = 12000
+temperatura_inicial = 2.0
+peso_debil = 1.0
+peso_ponderada = 0.2
+penalizacion = 100.0

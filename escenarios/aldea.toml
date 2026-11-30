@@ -1,0 +1,57 @@
+# Escenario del piloto (D11, D12), para no quemar Marte.
+# Bienes aprobados el 2026-09-26.
+id = "aldea"
+
+[[bienes]]
+nombre = "Leche"
+inicial = "L"
+perecedero = true
+
+[[bienes]]
+nombre = "Cuerda"
+inicial = "C"
+
+[[bienes]]
+nombre = "Barro"
+inicial = "B"
+
+[[bienes]]
+nombre = "Semillas"
+inicial = "S"
+
+[[bienes]]
+nombre = "Tinte"
+inicial = "T"
+
+[[bienes]]
+nombre = "Resina"
+inicial = "R"
+
+[textos]
+# lugar: para «En {lugar} no hay dinero» (D16).
+lugar = "la aldea"
+bienes_colectivo = "bienes"
+# bien: el término en singular («una plaga o una buena cosecha de un bien»).
+bien = "bien"
+jugador = "aldeano"
+jugadores = "aldeanos"
+perecedero_articulo = "la"
+deterioro = "se agria"
+bienvenida = """**Bienvenido a la aldea.**
+
+Vives en una aldea con otros aldeanos. Cada uno ha recibido una mezcla de bienes, y cada día tiene un encargo secreto: reunir unos bienes concretos antes de medianoche. Nadie tiene todo lo que necesita. Toca comerciar."""
+
+[encargos]
+# D32 y D39: el mensaje de cada mañana. Una variante por jugador y día, elegida con la sal.
+# «{lista}» es el encargo de hoy; la hora de la entrega la añade el bot (medianoche, o el cierre el
+# último día). Sin hablar de dinero ni de lo que se mide (D16, D21).
+narrado = [
+    "Buenos días. Hoy te toca reunir {lista}.",
+    "Buenos días. La familia del molino te ha encargado {lista}.",
+    "Buenos días. Para la feria de esta semana te piden {lista}.",
+    "Buenos días. Una vecina enferma te pide que le consigas {lista}.",
+    "Buenos días. Hay que arreglar la casa del concejo y te toca aportar {lista}.",
+    "Buenos días. Un viajero llega esta noche y necesita {lista}.",
+    "Buenos días. Los pastores bajan del monte y te encargan {lista}.",
+    "Buenos días. El consejo de la aldea cuenta contigo para reunir {lista}.",
+]

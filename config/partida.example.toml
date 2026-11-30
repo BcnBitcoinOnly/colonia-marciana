@@ -1,0 +1,28 @@
+# Ejemplo de configuración de partida. La real se copia a data/<partida>/partida.toml
+# (ignorado por git: lleva el tg_id del organizador).
+#
+# Arranque; el token no va nunca en este fichero, solo en la variable de entorno:
+#   TELEGRAM_BOT_TOKEN=<token> .venv/bin/python -m menger.telegram.bot --config data/piloto/partida.toml
+
+escenario = "escenarios/aldea.toml"      # piloto: aldea; juego real: marte (D11, D12)
+modo = "piloto"                          # "real" activa el umbral de 15 inscritos (D8)
+arranque = "2026-11-02T10:00"            # hora de Madrid si no lleva zona (D15)
+cierre = "2026-11-06T22:00"              # 4 noches exactas (D36): si no, no se genera el reparto
+admins = [123456789]                     # tg_id del organizador (D14.10)
+dir_datos = "data/piloto"                # data/piloto o data/real; el toml va dentro
+# generador = "config/generador-diario.toml"   # por defecto: encargos diarios de 12 u (D28, D37)
+# tope_alta = 24                         # con 4 jugadores hace falta subirlo (el bien de alta demanda no cabe)
+ofertas_abiertas_max = 3                 # máximo de ofertas abiertas por jugador (sin la clave: sin límite)
+# eventos = 2                            # D31: plagas o cosechas por partida (por defecto, 2)
+# altura_bloque_arranque = 870000        # D38 a: altura del último bloque de Bitcoin justo antes de /arrancar.
+                                         # Obligatoria en modo real: de ella sale el bloque del sorteo.
+bounty = "[importe]"                     # juego real: "30.000", bote del sorteo (D34)
+fecha_inscripcion = "[fecha]"
+fecha_charla = "[fecha]"
+
+# El grupo y sus temas no se configuran aquí: el organizador escribe
+# «/aqui registro», «/aqui mercado» y «/aqui cantina» dentro de cada tema.
+
+# Mini App (D20, D21). Solo la usa el bot con el API (rama miniapp); el de main ignora estas claves.
+# url_miniapp = "https://<dominio de la app>/"
+# api_escucha = "<IP privada>:<puerto>"         # nunca 0.0.0.0

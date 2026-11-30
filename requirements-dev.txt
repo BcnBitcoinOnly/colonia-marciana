@@ -1,0 +1,6 @@
+# Entorno local: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt -r requirements-dev.txt
+# Versiones instaladas el 2026-09-26 (pip freeze).
+pytest==9.1.1
+hypothesis==6.168.1
+# Tarjetas de inscripción (herramientas/tarjetas.py). Instalado el 2026-10-26; Python puro, sin dependencias.
+segno==1.6.6

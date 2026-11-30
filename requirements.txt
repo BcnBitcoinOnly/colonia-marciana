@@ -1,0 +1,20 @@
+# Dependencias del bot. Versiones instaladas y probadas el 2026-09-26 (pip freeze).
+python-telegram-bot[job-queue]==22.8
+APScheduler==3.11.3
+httpx==0.28.1
+tzlocal==5.4.4
+anyio==4.15.1
+certifi==2026.7.22
+h11==0.16.0
+httpcore==1.0.9
+idna==3.20
+# Mini App (D20). aiohttp añadido el 2026-10-01.
+# Instalado el 2026-10-01 (pip freeze); trae estas transitivas y no cambia ninguna de las anteriores.
+aiohttp==3.14.3
+aiohappyeyeballs==2.7.1
+aiosignal==1.4.0
+attrs==26.1.0
+frozenlist==1.8.0
+multidict==6.9.1
+propcache==0.5.4
+yarl==1.25.1

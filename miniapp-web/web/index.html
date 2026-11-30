@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="app-api" content="/api">
+<!-- "api": dentro de Telegram habla con el API y fuera pide abrirla desde Telegram. "demo": datos de ejemplo en todas partes. -->
+<meta name="app-modo" content="api">
+<!-- Opcional: "marte" o "aldea". Marca y paisaje antes de la primera respuesta del API (si falta, se mira el subdominio). -->
+<meta name="app-escenario" content="">
+<title></title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<div class="app" id="app">
+  <div class="demo-bar" id="demoBar" hidden>
+    <span><b>Modo demo</b> · datos de ejemplo, sin servidor</span>
+    <button class="demo-btn" id="demoNoche" type="button">Simular medianoche</button>
+  </div>
+
+  <header class="hero">
+    <canvas id="cielo" aria-hidden="true"></canvas>
+    <div class="over">
+      <div class="top">
+        <div class="brand"><span id="marca"></span><small id="subMarca">Cargando…</small></div>
+        <div class="clock"><strong id="reloj">--:--</strong><span id="cuenta"></span></div>
+      </div>
+      <div class="bottom">
+        <div class="days" id="dias"></div>
+        <span class="net" id="red" hidden>sin conexión</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="views" id="vistas">
+    <section class="view" id="v-almacen" role="tabpanel" aria-labelledby="t-almacen"><p class="cargando">Cargando tu almacén…</p></section>
+    <section class="view" id="v-mercado" role="tabpanel" aria-labelledby="t-mercado" hidden></section>
+    <section class="view" id="v-registro" role="tabpanel" aria-labelledby="t-registro" hidden></section>
+  </main>
+
+  <button class="fab" id="fab" type="button" hidden>+ Ofrecer</button>
+
+  <nav class="nav" role="tablist">
+    <button role="tab" id="t-almacen" data-tab="almacen" aria-selected="true" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M8 20v-6h8v6"/></svg>Almacén</button>
+    <button role="tab" id="t-mercado" data-tab="mercado" aria-selected="false" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Mercado<span class="badge" id="insignia" hidden></span></button>
+    <button role="tab" id="t-registro" data-tab="registro" aria-selected="false" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h12v18H6z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>Registro</button>
+  </nav>
+
+  <div id="capa"></div>
+  <div class="screen" id="bloqueo" hidden></div>
+</div>
+
+<script src="api.js"></script>
+<script src="sky.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

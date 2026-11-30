@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- Foto de 640×360 que pide BotFather para la Mini App «colonia» (/newapp). Sin «Menger» (D21).
+     Desde este directorio: chrome-headless-shell --headless --hide-scrollbars --force-device-scale-factor=1
+     --allow-file-access-from-files --virtual-time-budget=3000 --window-size=640,360
+     --screenshot=$PWD/colonia-640x360.png "file://$PWD/colonia-640x360.html" -->
+<html lang="es"><head><meta charset="utf-8"><title>Colonia</title>
+<style>
+@font-face { font-family: "Saira Stencil One"; src: url("../web/fonts/saira-stencil-one-400.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; src: url("../web/fonts/atkinson-hyperlegible-700.woff2") format("woff2"); }
+html, body { margin: 0; width: 640px; height: 360px; overflow: hidden; background: #150f13; }
+canvas { position: absolute; inset: 0; width: 640px; height: 360px; }
+.marca { position: absolute; left: 0; right: 0; top: 92px; text-align: center; color: #fff4e6;
+  text-shadow: 0 2px 18px rgba(20, 10, 16, .55); }
+h1 { font: 400 84px/1 "Saira Stencil One", sans-serif; letter-spacing: 6px; margin: 0; }
+p { font: 700 22px/1.2 "Atkinson Hyperlegible", sans-serif; letter-spacing: 1px; margin: 14px 0 0; opacity: .92; }
+</style></head>
+<body>
+<canvas id="c"></canvas>
+<div class="marca"><h1>COLONIA</h1><p>Juego de trueque en Marte</p></div>
+<script src="../web/sky.js"></script>
+<script>
+  const s = AppSky.crear(document.getElementById('c'), () => 18.3);   // el atardecer azul de Marte
+  s.escena('marte');
+</script>
+</body></html>
