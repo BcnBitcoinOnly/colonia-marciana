@@ -10,6 +10,13 @@ del cierre. Nadie tiene lo que necesita, así que hay que intercambiar. Un bien 
 y pierde un 10 % cada medianoche. Todas las operaciones se publican en un registro con un
 hash encadenado cada noche.
 
+## La partida y la charla
+
+- `docs/charla-meetup-2026-11-19/`: la presentación del meetup (fuente de presenterm, PDF y
+  notas del ponente).
+- `datos/partida-real-2026-11/`: los datos anónimos de la partida real, con cómo comprobar la
+  cadena de hashes y el sorteo.
+
 ## Qué hay
 
 - `menger/dominio/`: bienes, cantidades, deterioro, calendario y parseo de comandos.
